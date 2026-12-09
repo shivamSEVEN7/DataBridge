@@ -32,9 +32,6 @@ Thumbs.db
 .ruff_cache/
 *.log
 
-# UV
-uv.lock
-
 # Streamlit
 .streamlit/secrets.toml
 
