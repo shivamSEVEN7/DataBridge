@@ -10,7 +10,6 @@ Drop CSV or Excel files into the UI, type a question in plain English, and DataB
 - Execute the query and show results
 - Explain what the data means (optional)
 
-![Home](screenshots/home.png)
 
 ## Features
 
@@ -25,6 +24,8 @@ Drop CSV or Excel files into the UI, type a question in plain English, and DataB
 - **Smart unanswerable detection** — instantly tells you when data doesn't exist
 
 ## Screenshots
+### Home Page
+![Home](screenshots/home.png)
 
 ### Files loaded
 ![Files loaded](screenshots/files%20loaded.png)
