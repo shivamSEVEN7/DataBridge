@@ -16,9 +16,6 @@ Drop CSV or Excel files into the UI, type a question in plain English, and DataB
 
 - **Multiple files** — CSV and Excel (.xlsx, .xls) supported
 - **Multi-sheet Excel** — pick which sheets to load, name each table individually
-
-  ![Excel multi-sheet upload](screenshots/Excel%20Sheet%20Uploaded%20with%20multiple%20sheets.png)
-
 - **Joins across tables** — ask questions that combine data from multiple files/sheets
 - **Self-correcting SQL** — if a query fails, it automatically retries with fixes (up to 3x)
 - **Schema-aware validation** — catches invalid tables/columns before execution
@@ -27,12 +24,21 @@ Drop CSV or Excel files into the UI, type a question in plain English, and DataB
 - **Optional analysis** — toggle natural-language explanation to save LLM calls
 - **Smart unanswerable detection** — instantly tells you when data doesn't exist
 
+## Screenshots
+
+### Files loaded
 ![Files loaded](screenshots/files%20loaded.png)
 
+### Table preview
 ![Table preview](screenshots/table%20preview.png)
 
+### Excel multi-sheet upload
+![Excel multi-sheet upload](screenshots/Excel%20Sheet%20Uploaded%20with%20multiple%20sheets.png)
+
+### Query results
 ![Query results](screenshots/Query%20Executed%20Result%20Displayed.png)
 
+### Generated SQL
 ![Generated SQL](screenshots/Generated%20Sql.png)
 
 ## Quick start
